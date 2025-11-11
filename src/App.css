@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap");
+
+body {
+  font-family: "Momo Signature", cursive;
+}
+
+header {
+  background-color: #333333;
+  color: white;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+h2 {
+  font-size: 30px;
+}
+
+main {
+  /* pour donner une taille selon la hauteur de l'écran, on utilisera vh (viewport height) */
+  /* il existe l'unité vw (viewport width) */
+  min-height: calc(100vh - 163px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  width: 1200px;
+  margin: 20px auto;
+}
+
+article {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+article > div {
+  display: flex;
+  gap: 3px;
+}
+
+.red {
+  border: 10px solid #e30413;
+}
+.green {
+  border: 10px solid green;
+}
+.yellow {
+  border: 10px solid #ffee00;
+}
+.blue {
+  border: 10px solid blue;
+}
+.salmon {
+  border: 10px solid salmon;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #dddddd;
+  height: 63px;
+  font-size: 18px;
+}
+
+footer span {
+  font-weight: bold;
+  margin: 0 5px;
+}
